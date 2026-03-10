@@ -1,0 +1,4 @@
+playwright
+fastmcp
+beautifulsoup4
+readability-lxml
